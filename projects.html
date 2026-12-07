@@ -1,118 +1,52 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Projects | Emerging Media 1</title>
 
-    <!-- Artistic fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&family=Josefin+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-
     <style>
-        * {
-            box-sizing: border-box;
-        }
 
         body {
+            font-family: Arial, sans-serif;
             margin: 0;
-            min-height: 100vh;
-            padding: 35px 6%;
+            padding: 40px;
             color: white;
 
-            /* Red fabric background */
-            background-image:
-                linear-gradient(
-                    rgba(0, 0, 0, 0.25),
-                    rgba(0, 0, 0, 0.25)
-                ),
-                url("RedFabric01.jpeg");
-
+            background-image: url("RedFabric01.jpg");
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
             background-attachment: fixed;
+            min-height: 100vh;
         }
 
-        /* Navigation */
         nav {
-            display: flex;
-            gap: 30px;
-            margin-bottom: 100px;
+            margin-bottom: 80px;
         }
 
         nav a {
-            font-family: 'Josefin Sans', sans-serif;
-            font-size: 13px;
-            letter-spacing: 3px;
-            text-transform: uppercase;
             color: white;
             text-decoration: none;
-            transition: opacity 0.3s ease;
+            margin-right: 25px;
+            font-size: 16px;
         }
 
-        nav a:hover {
-            opacity: 0.6;
-        }
-
-        /* Main heading */
         h1 {
-            font-family: 'Bodoni Moda', serif;
-            font-size: clamp(55px, 10vw, 110px);
-            font-weight: 400;
-            letter-spacing: -3px;
-            margin: 0 0 50px 0;
+            font-size: 50px;
+            font-weight: normal;
         }
 
-        /* Project list */
-        .projects {
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-            gap: 18px;
+        .project {
+            margin: 25px 0;
         }
 
         .project a {
-            font-family: 'Bodoni Moda', serif;
-            font-size: clamp(28px, 5vw, 48px);
-            font-weight: 400;
             color: white;
             text-decoration: none;
-            transition: all 0.3s ease;
+            font-size: 30px;
         }
 
         .project a:hover {
-            font-style: italic;
-            padding-left: 18px;
-            opacity: 0.7;
-        }
-
-        /* Small footer */
-        footer {
-            margin-top: 100px;
-            font-family: 'Josefin Sans', sans-serif;
-            font-size: 11px;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-        }
-
-        @media (max-width: 600px) {
-            nav {
-                margin-bottom: 65px;
-                gap: 18px;
-            }
-
-            nav a {
-                font-size: 11px;
-                letter-spacing: 2px;
-            }
-
-            h1 {
-                margin-bottom: 35px;
-            }
+            text-decoration: underline;
         }
 
     </style>
@@ -126,35 +60,23 @@
         <a href="projects.html">Projects</a>
     </nav>
 
-    <main>
+    <h1>Projects</h1>
 
-        <h1>Projects</h1>
+    <div class="project">
+        <a href="photoEssay.html">Incantation I</a>
+    </div>
 
-        <div class="projects">
+    <div class="project">
+        <a href="incantation2.html">Incantation II</a>
+    </div>
 
-            <div class="project">
-                <a href="photoEssay.html">Incantation I</a>
-            </div>
+    <div class="project">
+        <a href="incantation3.html">Incantation III</a>
+    </div>
 
-            <div class="project">
-                <a href="incantation2.html">Incantation II</a>
-            </div>
-
-            <div class="project">
-                <a href="incantation3.html">Incantation III</a>
-            </div>
-
-            <div class="project">
-                <a href="incantation4.html">Incantation IV</a>
-            </div>
-
-        </div>
-
-    </main>
-
-    <footer>
-        Emerging Media 1
-    </footer>
+    <div class="project">
+        <a href="incantation4.html">Incantation IV</a>
+    </div>
 
 </body>
 </html>
