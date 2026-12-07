@@ -2,6 +2,8 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Projects | Emerging Media 1</title>
 
     <link href="https://fonts.googleapis.com/css2?family=Yellowtail&display=swap" rel="stylesheet">
@@ -22,16 +24,29 @@
             min-height: 100vh;
         }
 
-        @keyframes changingColor {
-            0%   { color: #FFAD60; }
-            25%  { color: #FF9500; }
-            50%  { color: #FF8000; }
-            75%  { color: #FF6600; }
-            100% { color: #FFAD60; }
+        /* Slowly changing orange text */
+
+        h1, nav a, .project a {
+            color: #FF9500;
+            animation: colorShift 15s ease-in-out infinite;
         }
 
-        h1, a {
-            animation: changingColor 12s ease-in-out infinite;
+        @keyframes colorShift {
+            0%, 100% {
+                color: #FFD0A3;
+            }
+
+            25% {
+                color: #FFAD60;
+            }
+
+            50% {
+                color: #FF9500;
+            }
+
+            75% {
+                color: #FF6600;
+            }
         }
 
         nav {
@@ -39,7 +54,6 @@
         }
 
         nav a {
-            color: #FF9500;
             text-decoration: none;
             margin-right: 25px;
             font-size: 24px;
@@ -50,4 +64,58 @@
         }
 
         h1 {
-            font-size: 55
+            font-size: 55px;
+            font-weight: normal;
+        }
+
+        .project {
+            margin: 25px 0;
+        }
+
+        .project a {
+            text-decoration: none;
+            font-size: 38px;
+            font-weight: normal;
+        }
+
+        .project a:hover {
+            text-decoration: underline;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            h1, nav a, .project a {
+                animation: none;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="blog.html">Blog</a>
+        <a href="projects.html">Projects</a>
+    </nav>
+
+    <h1>Projects</h1>
+
+    <div class="project">
+        <a href="photoEssay.html">Incantation I</a>
+    </div>
+
+    <div class="project">
+        <a href="incantation2.html">Incantation II</a>
+    </div>
+
+    <div class="project">
+        <a href="incantation3.html">Incantation III</a>
+    </div>
+
+    <div class="project">
+        <a href="incantation4.html">Incantation IV</a>
+    </div>
+
+</body>
+</html>
