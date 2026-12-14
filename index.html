@@ -1,65 +1,90 @@
+
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Amy Freesun - Emerging Media 1</title>
+  <title>Amy Freesun | Emerging Media 1</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Yellowtail&display=swap" rel="stylesheet">
 
   <style>
-
     body {
-      font-family: Arial, sans-serif;
-      color: #25194f;
-      background: linear-gradient(#dff7ff, #ff9b6a, #a31346);
-      min-height: 100vh;
-      margin: 40px;
+      margin: 0;
+      padding: 40px;
+      background-color: #450b1e;
+      background-image: url("redbackground1.jpeg");
+      background-repeat: repeat;
+      background-size: 300px auto;
+      font-family: "Yellowtail", cursive;
+      color: #FFD6E5;
     }
 
-    h1 {
-      font-size: 50px;
+    nav {
+      margin-bottom: 80px;
     }
 
-    .eclipse {
-      width: 100px;
-      height: 100px;
-      background: #a31346;
-      border-radius: 50%;
-      margin-top: 40px;
-    }
-
-    .links {
-      margin-top: 70px;
-    }
-
-    a {
-      color: #25194f;
+    nav a {
+      color: #FFD6E5;
+      text-decoration: none;
+      font-size: 28px;
       margin-right: 30px;
     }
 
+    nav a:hover {
+      color: #DFF7FF;
+    }
+
+    main {
+      text-align: center;
+      margin: 0 auto;
+      max-width: 1000px;
+    }
+
+    h1 {
+      font-size: 85px;
+      font-weight: normal;
+      margin: 20px 0;
+    }
+
+    p {
+      font-size: 32px;
+      line-height: 1.4;
+    }
+
+    .eclipse {
+      width: 300px;
+      max-width: 100%;
+    }
   </style>
-
 </head>
-
 
 <body>
 
-  <div class="eclipse"></div>
-
-  <h1>Amy Freesun</h1>
-
-  <p>
-    A blog for Emerging Media 1<br>
-    Hunter College, Integrated Media Arts
-  </p>
-
-  <div class="links">
-
+  <nav>
+    <a href="index.html">Home</a>
     <a href="blog.html">Blog</a>
-
     <a href="projects.html">Projects</a>
+  </nav>
 
-  </div>
+  <main>
+
+    <a href="https://giphy.com/gifs/year-eclipse-fear-a213x9xsb5wA">
+      <img class="eclipse"
+           src="https://media.giphy.com/media/a213x9xsb5wA/giphy.gif"
+           alt="Animated solar eclipse">
+    </a>
+
+    <h1>Amy Freesun</h1>
+
+    <p>
+      Emerging Media 1<br>
+      Hunter College<br>
+      Integrated Media Arts
+    </p>
+
+  </main>
 
 </body>
-
 </html>
