@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,9 +12,8 @@
             font-family: 'Yellowtail', cursive;
             margin: 0;
             padding: 40px;
-            color: #A5D8FF;
-            background-color: #850C26;
-            background-image: url("Backgroundred_4.jpg");
+            color: #FF9500;
+            background-image: url("RedFabric04.jpg");
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
@@ -23,90 +22,20 @@
             box-sizing: border-box;
         }
 
-        nav {
-            margin-bottom: 60px;
-        }
-
-        nav a {
-            color: #A5D8FF;
-            text-decoration: none;
-            margin-right: 25px;
-            font-size: 24px;
+        h1, nav a {
+            color: #FF9500;
             animation: colorShift 15s ease-in-out infinite;
-        }
-
-        nav a:hover {
-            text-decoration: underline;
-        }
-
-        h1 {
-            font-size: 55px;
-            font-weight: normal;
-            text-align: center;
-            animation: colorShift 15s ease-in-out infinite;
-        }
-
-        .video {
-            max-width: 1000px;
-            margin: 40px auto;
         }
 
         @keyframes colorShift {
-            0%, 100% { color: #A5D8FF; }
-            25% { color: #D5F2FF; }
-            50% { color: #B8E4FF; }
-            75% { color: #A9C6FF; }
+            0%, 100% { color: #FFD0A3; }
+            25% { color: #FFAD60; }
+            50% { color: #FF9500; }
+            75% { color: #FF6600; }
         }
 
-        body.video-playing h1,
-        body.video-playing nav a {
-            animation: none;
-            color: #A5D8FF;
+        nav {
+            margin-bottom: 80px;
         }
 
-        @media (prefers-reduced-motion: reduce) {
-            h1, nav a {
-                animation: none;
-            }
-        }
-    </style>
-</head>
-
-<body>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="blog.html">Blog</a>
-        <a href="projects.html">Projects</a>
-    </nav>
-
-    <h1>Incantation III | hole</h1>
-
-    <div class="video">
-        <div style="padding:56.25% 0 0 0;position:relative;">
-            <iframe
-                id="vimeo-player"
-                src="https://vimeo.com/1255559545"
-                allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
-                referrerpolicy="strict-origin-when-cross-origin"
-                style="position:absolute;top:0;left:0;width:100%;height:100%;"
-                title="Hole"
-                allowfullscreen>
-            </iframe>
-        </div>
-    </div>
-
-    <script src="https://player.vimeo.com/api/player.js"></script>
-
-    <script>
-        const player = new Vimeo.Player(
-            document.getElementById('vimeo-player')
-        );
-
-        player.on('play', function() {
-            document.body.classList.add('video-playing');
-        });
-    </script>
-
-</body>
-</html>
+        nav a {
